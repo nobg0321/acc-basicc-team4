@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main(void)
+{
+	int hotdogPrice_won = 1800;
+	int cheesehotdogPrice_won = 2300;
+	int potatohotdogPrice_won = 3200;
+
+	int hotdogWeight_g = 100;
+	int cheesehotdogWeight_g = 130;
+	int potatohotdogWeight_g = 200;
+
+	int hotdog_cnt = 10;
+	int cheesehotdog_cnt = 15;
+	int potatohotdog_cnt = 25;
+
+	return 0;
+}
